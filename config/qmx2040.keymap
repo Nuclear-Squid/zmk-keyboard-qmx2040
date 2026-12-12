@@ -109,9 +109,9 @@
     base_layer: base_layer {
       display-name = "Base";
       bindings = <
-        &kp ESC   &kp N1 &kp N2  &kp N3 &kp N4 &kp N5 &kp ESC       MY_SCRNSHR &kp N6  &kp N7  &kp N8    &kp N9  &kp N0     &kp C_PP     &kp PSCRN
-        &kp TAB   &kp Q  &kp W   &kp E  &kp R  &kp T  &trans        &trans     &kp Y   &kp U   &kp I     &kp O   &kp P      &kp C_PREV   &kp C_NEXT
-        &trans    HRM_A  HRM_S   HRM_D  HRM_F  &kp G  &to L_DOFUS   &to L_GAME &kp H   HRM_J   HRM_K     HRM_L   HRM_SEMI   &kp C_VOL_DN &kp C_VOL_UP
+        &kp ESC   &kp N1 &kp N2  &kp N3 &kp N4 &kp N5 &trans        MY_SCRNSHR &kp N6  &kp N7  &kp N8    &kp N9  &kp N0     &kp C_PP     &kp PSCRN
+        &kp TAB   &kp Q  &kp W   &kp E  &kp R  &kp T  &trans       &to L_DOFUS &kp Y   &kp U   &kp I     &kp O   &kp P      &kp C_PREV   &kp C_NEXT
+        &trans    HRM_A  HRM_S   HRM_D  HRM_F  &kp G  &trans        &to L_GAME &kp H   HRM_J   HRM_K     HRM_L   HRM_SEMI   &kp C_VOL_DN &kp C_VOL_UP
                   &kp Z  &kp X   &kp C  &kp V  &kp B                           &kp N   &kp M   &kp COMMA &kp DOT &kp FSLH
                          MY_MUTE &trans TK_SFT TK_SPC TK_TAB        TK_ENT     TK_BSPC TK_RALT &trans    &trans
           &trans  &trans  &trans  &trans  &trans
@@ -162,9 +162,9 @@
       display-name = "Dofus";
       bindings = <
         &trans   &kp N1  &kp N2 &kp N3 &kp N4    &kp N5    &kp BSPC         &trans &trans &trans   &trans   &trans    &trans &trans &trans
-        &kp H    &kp N6  &kp N7 &kp N8 &kp N9    &kp N0    &kp RET          &trans &trans &trans   &kp UP   &trans    &trans &trans &trans
-        &kp LALT &kp A   &kp S  &kp I  &kp MINUS &kp EQUAL &to L_BASE   &to L_BASE &trans &kp LEFT &kp DOWN &kp RIGHT &trans &trans &trans
-                 &kp Z   &kp X  &kp C  &kp F     &kp U                             &trans &trans   &trans   &trans    &trans
+        &kp H    &kp N6  &kp N7 &kp N8 &kp N9    &kp N0    &kp RET      &to L_BASE &trans &trans   &kp UP   &trans    &trans &trans &trans
+        &kp LALT &kp A   &kp S  &kp I  &kp MINUS &kp EQUAL &kp F1       &to L_BASE &trans &kp LEFT &kp DOWN &kp RIGHT &trans &trans &trans
+                 &kp Z   &kp X  &kp C  &kp U     &kp B                             &trans &trans   &trans   &trans    &trans
                  MY_MUTE &kp W  &kp Y  &kp LCTL  &kp LSHFT                  &trans &trans &trans   &trans   &trans
           &trans  &trans  &trans  &trans  &trans
       >;
