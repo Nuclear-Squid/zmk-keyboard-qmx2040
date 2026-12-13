@@ -234,13 +234,13 @@ rp2040_gpio: &gpio0 {
     // completely, as the rise time gets too slow for a rising edge to be
     // considered `high` before the following falling edge.
     //
-    // The following two properties (rp2040-specific) alter the time spent in
-    // both the high and low states, to:
+    // The two following properties (rp2040-specific) alter the time spent by
+    // the I2C clock in the high and low states, respectively. This is done to:
     // 1. slightly slow down the bit-rate (107kHz -> 97kHz)
-    // 2. increase the positive duty-cycle (50% -> 60%)
+    // 2. increase the positive duty-cycle of the clock (50% -> 60%)
     //
-    // Combined, this equates to increasing the time spent in the `high` state
-    // by about 30%.
+    // Together, those timing adjustments increase the time spent in the `high`
+    // state by about 30%.
 
     // Lengthen the time spent at the `high` state on the clock, to give more
     // head room for higher capacitance cables to raise the signal to 3.3V.
