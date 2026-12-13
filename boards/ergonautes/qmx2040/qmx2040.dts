@@ -232,7 +232,7 @@ rp2040_gpio: &gpio0 {
     //
     // In some cases, this can result in the I2C communication failing
     // completely, as the rise time gets too slow for a rising edge to be
-    // considered `high` before the following falling-edge.
+    // considered `high` before the following falling edge.
     //
     // The following two properties (rp2040-specific) alter the time spent in
     // both the high and low states, to:
