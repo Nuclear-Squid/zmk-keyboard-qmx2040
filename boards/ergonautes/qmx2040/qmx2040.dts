@@ -49,7 +49,7 @@
     // to poll the state of the keys, since while getting the state of every
     // input can be done in one significant operation, asserting the outputs
     // has to be done individually.
-    //
+
     // While the performance gains for the left hand (directly asserted and
     // read by the MCU) are marginal, this significantly reduces the amount of
     // I2C transactions needed to poll the right hand (since we assert 5 pins
