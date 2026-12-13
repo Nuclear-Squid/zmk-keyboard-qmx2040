@@ -227,7 +227,7 @@ rp2040_gpio: &gpio0 {
 
     // Some lower-quality TRRS cables may struggle to properly carry out the
     // I2C communication, as the capacitance of the cable between the SCL and
-    // VCC lines, combined with the pull-up resistors create a low-pass filter
+    // VCC lines, combined with the pull-up resistors, create a low-pass filter
     // that significantly slows down the rise time of the clock.
     //
     // In some cases, this can result in the I2C communication failing
