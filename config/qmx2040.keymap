@@ -1,5 +1,7 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
+
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 5    // default: 10
 #include <dt-bindings/zmk/pointing.h>
 
 #include <dt-bindings/zmk/oskey.h>
@@ -8,6 +10,12 @@
 
 #include "config.h"
 
+
+
+&msc {
+    time-to-max-speed-ms = <50>;
+    acceleration-exponent = <0>;
+};
 
 
 &sl { ignore-modifiers; }; // keep one-shot-mods when chained into a one-shot-layer
